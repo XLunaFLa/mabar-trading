@@ -1,0 +1,101 @@
+export type IndicatorTab = "Indicators" | "Strategies" | "Profiles" | "Patterns" | "Options";
+
+export interface IndicatorEntry {
+  id: string;
+  label: string;
+  tab: IndicatorTab;
+  pane: "overlay" | "oscillator";
+  badge?: string;
+}
+
+export const INDICATOR_CATALOG: IndicatorEntry[] = [
+  // Indicators A - Z (matching TradingView Technicals modal)
+  { id: "VOL_24H", label: "24-hour volume", tab: "Indicators", pane: "oscillator" },
+  { id: "AD", label: "Accumulation/distribution", tab: "Indicators", pane: "oscillator" },
+  { id: "ALMA", label: "Arnaud Legoux moving average", tab: "Indicators", pane: "overlay" },
+  { id: "AROON", label: "Aroon", tab: "Indicators", pane: "oscillator" },
+  { id: "AROON_OSC", label: "Aroon oscillator", tab: "Indicators", pane: "oscillator" },
+  { id: "ADR", label: "Average daily range", tab: "Indicators", pane: "oscillator" },
+  { id: "ADX", label: "Average directional index", tab: "Indicators", pane: "oscillator" },
+  { id: "ATR14", label: "Average true range", tab: "Indicators", pane: "oscillator" },
+  { id: "AO", label: "Awesome oscillator", tab: "Indicators", pane: "oscillator" },
+  { id: "BOP", label: "Balance of power", tab: "Indicators", pane: "oscillator" },
+  { id: "BB20", label: "Bollinger Bands", tab: "Indicators", pane: "overlay" },
+  { id: "BB_PCTB", label: "Bollinger Bands %b", tab: "Indicators", pane: "oscillator" },
+  { id: "BBW", label: "Bollinger BandWidth", tab: "Indicators", pane: "oscillator" },
+  { id: "BBP", label: "Bull bear power", tab: "Indicators", pane: "oscillator" },
+  { id: "CMF", label: "Chaikin money flow", tab: "Indicators", pane: "oscillator" },
+  { id: "CHAIKIN_OSC", label: "Chaikin oscillator", tab: "Indicators", pane: "oscillator" },
+  { id: "CMO", label: "Chande momentum oscillator", tab: "Indicators", pane: "oscillator" },
+  { id: "CHOP", label: "Choppiness index", tab: "Indicators", pane: "oscillator" },
+  { id: "CCI20", label: "Commodity channel index", tab: "Indicators", pane: "oscillator" },
+  { id: "COPPOCK", label: "Coppock curve", tab: "Indicators", pane: "oscillator" },
+  { id: "DPO", label: "Detrended price oscillator", tab: "Indicators", pane: "oscillator" },
+  { id: "DMI", label: "Directional movement index", tab: "Indicators", pane: "oscillator" },
+  { id: "DONCHIAN20", label: "Donchian channels", tab: "Indicators", pane: "overlay" },
+  { id: "DEMA", label: "Double exponential moving average", tab: "Indicators", pane: "overlay" },
+  { id: "ENV", label: "Envelope", tab: "Indicators", pane: "overlay" },
+  { id: "EMA50", label: "Exponential moving average (50)", tab: "Indicators", pane: "overlay" },
+  { id: "EMA9", label: "Exponential moving average (9)", tab: "Indicators", pane: "overlay" },
+  { id: "EMA20", label: "Exponential moving average (20)", tab: "Indicators", pane: "overlay" },
+  { id: "EMA200", label: "Exponential moving average (200)", tab: "Indicators", pane: "overlay" },
+  { id: "FISHER", label: "Fisher transform", tab: "Indicators", pane: "oscillator" },
+  { id: "HIST_VOL", label: "Historical volatility", tab: "Indicators", pane: "oscillator" },
+  { id: "HMA", label: "Hull moving average", tab: "Indicators", pane: "overlay" },
+  { id: "ICHIMOKU", label: "Ichimoku cloud", tab: "Indicators", pane: "overlay" },
+  { id: "KAMA", label: "Kaufman's adaptive moving average", tab: "Indicators", pane: "overlay" },
+  { id: "KELTNER", label: "Keltner channels", tab: "Indicators", pane: "overlay" },
+  { id: "KST", label: "Know sure thing", tab: "Indicators", pane: "oscillator" },
+  { id: "LSMA", label: "Least squares moving average", tab: "Indicators", pane: "overlay" },
+  { id: "MCGINLEY", label: "McGinley dynamic", tab: "Indicators", pane: "overlay" },
+  { id: "MOM", label: "Momentum", tab: "Indicators", pane: "oscillator" },
+  { id: "MFI", label: "Money flow index", tab: "Indicators", pane: "oscillator" },
+  { id: "MACD", label: "Moving average convergence divergence", tab: "Indicators", pane: "oscillator" },
+  { id: "MA_CROSS", label: "Moving average crossover", tab: "Indicators", pane: "overlay" },
+  { id: "MA_RIBBON", label: "Moving average ribbon", tab: "Indicators", pane: "overlay" },
+  { id: "OBV", label: "On-balance volume", tab: "Indicators", pane: "oscillator" },
+  { id: "PSAR", label: "Parabolic SAR", tab: "Indicators", pane: "overlay" },
+  { id: "PVO", label: "Percentage volume oscillator", tab: "Indicators", pane: "oscillator" },
+  { id: "PIVOT_STD", label: "Pivot points standard", tab: "Indicators", pane: "overlay" },
+  { id: "PRICE_OSC", label: "Price oscillator", tab: "Indicators", pane: "oscillator" },
+  { id: "ROC", label: "Rate of change", tab: "Indicators", pane: "oscillator" },
+  { id: "RSI14", label: "Relative strength index", tab: "Indicators", pane: "oscillator" },
+  { id: "RVI", label: "Relative vigor index", tab: "Indicators", pane: "oscillator" },
+  { id: "SMA20", label: "Simple moving average (20)", tab: "Indicators", pane: "overlay" },
+  { id: "SMA50", label: "Simple moving average (50)", tab: "Indicators", pane: "overlay" },
+  { id: "SMA200", label: "Simple moving average (200)", tab: "Indicators", pane: "overlay" },
+  { id: "SMMA", label: "Smoothed moving average", tab: "Indicators", pane: "overlay" },
+  { id: "STOCH", label: "Stochastic", tab: "Indicators", pane: "oscillator" },
+  { id: "STOCH_RSI", label: "Stochastic RSI", tab: "Indicators", pane: "oscillator" },
+  { id: "SUPERTREND", label: "Supertrend", tab: "Indicators", pane: "overlay" },
+  { id: "TWAP", label: "Time-weighted average price", tab: "Indicators", pane: "overlay" },
+  { id: "TEMA", label: "Triple exponential moving average", tab: "Indicators", pane: "overlay" },
+  { id: "TRIX", label: "TRIX", tab: "Indicators", pane: "oscillator" },
+  { id: "TSI", label: "True strength index", tab: "Indicators", pane: "oscillator" },
+  { id: "UO", label: "Ultimate oscillator", tab: "Indicators", pane: "oscillator" },
+  { id: "VOL", label: "Volume", tab: "Indicators", pane: "oscillator" },
+  { id: "VWAP", label: "Volume-weighted average price", tab: "Indicators", pane: "overlay" },
+  { id: "VWMA", label: "Volume-weighted moving average", tab: "Indicators", pane: "overlay" },
+  { id: "VORTEX", label: "Vortex indicator", tab: "Indicators", pane: "oscillator" },
+  { id: "WMA", label: "Weighted moving average", tab: "Indicators", pane: "overlay" },
+  { id: "ALLIGATOR", label: "Williams alligator", tab: "Indicators", pane: "overlay" },
+  { id: "WILLR", label: "Williams percent range", tab: "Indicators", pane: "oscillator" },
+  { id: "WOODIES_CCI", label: "Woodies CCI", tab: "Indicators", pane: "oscillator" },
+  { id: "ZIGZAG", label: "Zigzag", tab: "Indicators", pane: "overlay" },
+
+  // Strategies / Profiles / Patterns / Options tabs
+  { id: "STRAT_MA", label: "MovingAvg2Line Cross Strategy", tab: "Strategies", pane: "overlay" },
+  { id: "STRAT_RSI", label: "RSI Strategy", tab: "Strategies", pane: "oscillator" },
+  { id: "STRAT_MACD", label: "MACD Strategy", tab: "Strategies", pane: "oscillator" },
+  { id: "STRAT_ST", label: "Supertrend Strategy", tab: "Strategies", pane: "overlay" },
+  { id: "PROF_VPVR", label: "Visible Range Volume Profile", tab: "Profiles", pane: "overlay" },
+  { id: "PROF_SESS", label: "Session Volume Profile", tab: "Profiles", pane: "overlay" },
+  { id: "PAT_AUTO_KEY", label: "Auto key levels", tab: "Patterns", pane: "overlay", badge: "BETA" },
+  { id: "PAT_AUTO_TREND", label: "Auto trendlines", tab: "Patterns", pane: "overlay", badge: "BETA" },
+  { id: "PAT_AUTO_FIB", label: "Auto fib retracement", tab: "Patterns", pane: "overlay" },
+  { id: "OPT_HV", label: "Historical Volatility", tab: "Options", pane: "oscillator" },
+];
+
+export const OSCILLATOR_IDS = new Set(
+  INDICATOR_CATALOG.filter((i) => i.pane === "oscillator").map((i) => i.id)
+);
